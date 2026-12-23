@@ -1,52 +1,47 @@
-# Opaa, eu sou a Maria Beatriz! 👋
-
-Estudante de **Engenharia de Software** na **Jala University**. Atualmente, atuo como desenvolvedora focando no ecossistema **Fullstack, Mobile e Web**, sempre buscando aprimorar minhas habilidades com arquitetura de software e novas tecnologias.
-
----
-
-### O que estou estudando
-Estou em uma jornada contínua de especialização técnica, atuando com:
-- **Linguagens:** Java, PHP, Node.js, TypeScript e JavaScript.
-- **Desenvolvimento Mobile:** React Native, Expo, React e aplicações reativas.
-- **Bancos de Dados:** MySQL, SQL Server, PostgreSQL e Realm DB.
-- **Infraestrutura:** AWS, Docker, Git e CI/CD.
-- **Fundamentos:** Lógica de programação, Padrões de Projeto e Pensamento Computacional.
+<div align="center">
+  <h1>Maria Beatriz</h1>
+  <p>
+    <strong>Software Engineering</strong> · <strong>Mobile and Full-Stack Development</strong> · <strong>Head of Development</strong>
+  </p>
+  <p>
+    <a href="mailto:mariabeatrizcod@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maria-beatriz-b800b8304/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://portfolio-49c5.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=sparkles&logoColor=white" alt="Portfolio" /></a>
+  </p>
+</div>
 
 ---
 
-### Tecnologias
+### About Me
+
+Pursuing a **Bachelor of Science in Software Engineering** at **Jala University**, with a strong focus on software architecture, engineering quality, and hands-on product development. I work as a **Mobile and Full-Stack Developer** and serve as **Head of Development**, leading end-to-end delivery of mobile applications, REST APIs, and scalable web platforms.
+
+---
+
+### Tech Stack
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/RealmDB-39477F?style=for-the-badge&logo=realm&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-webservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,php,laravel,java,cs,dotnet,python,postgres,mysql,sqlite,mongodb,docker,aws,git&perline=10" alt="Tech Stack" />
+  </a>
 </p>
 
+- **Mobile and Frontend:** React Native, Expo, TypeScript, React, Next.js, Tailwind CSS
+- **Backend and APIs:** Java, PHP, Node.js, C#, Python
+- **Databases and Infrastructure:** PostgreSQL, MySQL, SQLite, RealmDB, MongoDB, Supabase, Docker, AWS, Git
+
 ---
 
-### Estatísticas do GitHub
+### Certifications and Training
+
+- **DIO** - TypeScript Full-Stack Developer and JavaScript ES6
+- **Capacita iRede** - Java Development
+- **Geração Tech** - Full-Stack Development
+- **Curso em Vídeo** - JavaScript and Programming Logic
+
+---
+
+### GitHub Activity
+
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api?username=Mariastodi&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Mariastodi&layout=compact&langs_count=7&theme=dark"/>
-</p>
-
----
-
-### Vamos trocar uma ideia?
-<p align="left">
-  <a href="mailto:mariabeatrizcod@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://maria-beatriz.onrender.com/">
-    <img src="https://img.shields.io/badge/Meus_Contatos-000?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
+  <img height="155" src="https://streak-stats.demolab.com?user=Mariastodi&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mariastodi&layout=compact&theme=tokyonight&hide_border=true&border_radius=8&langs_count=6" alt="Most Used Languages" />
 </p>

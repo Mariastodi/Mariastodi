@@ -4,7 +4,7 @@
     <strong>Software Engineering</strong> · <strong>Mobile and Full-Stack Development</strong> · <strong>Head of Development</strong>
   </p>
   <p>
-    <a href="mailto:mariabeatrizcod@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maria-beatriz-b800b8304/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://portfolio-49c5.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=sparkles&logoColor=white" alt="Portfolio" /></a>
+    <a href="mailto:mariabeatrizcod@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maria-beatriz-b800b8304/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://mariabeatriz.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=sparkles&logoColor=white" alt="Portfolio" /></a>
   </p>
 </div>
 
